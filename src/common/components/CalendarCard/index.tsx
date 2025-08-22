@@ -1,0 +1,98 @@
+import { format } from 'date-fns';
+import { vi } from 'date-fns/locale';
+import { DateFormatter, DayPicker } from 'react-day-picker';
+import 'react-day-picker/dist/style.css';
+
+import * as CS from 'src/common/components/Styles';
+import * as S from './Styles';
+import { color } from 'src/common/utils/styles';
+
+function CalendarCard() {
+  const today = new Date();
+  const weddingDate = new Date(Date.UTC(2025, 9, 19)); // 19th October 2025
+  console.log(`Wedding Date: ${weddingDate}`);
+
+  const seasonEmoji: Record<string, string> = {
+    winter: '⛄️',
+    spring: '🌸',
+    summer: '🌻',
+    autumn: '🍂',
+  };
+
+  const getSeason = (month: Date): string => {
+    const monthNumber = month.getMonth();
+    if (monthNumber >= 11 && monthNumber < 2) return 'winter';
+    if (monthNumber >= 2 && monthNumber < 5) return 'spring';
+    if (monthNumber >= 5 && monthNumber < 8) return 'summer';
+    else return 'autumn';
+  };
+
+  const formatCaption: DateFormatter = (date, options) => {
+    const season = getSeason(date);
+    return (
+      <>
+        <span role="img" aria-label={season}>
+          {seasonEmoji[season]}
+          &nbsp; &nbsp;
+        </span>
+        <S.CalendarTitle>
+          {format(date, 'YYY MMMM', { locale: vi })}
+        </S.CalendarTitle>
+      </>
+    );
+  };
+
+  const oneDay = 24 * 60 * 60 * 1000;
+  console.log(`Wedding Date: ${weddingDate}`);
+  console.log(`Today: ${today}`);
+  const diffDays = Math.round(
+    (weddingDate.getTime() - today.getTime()) / oneDay,
+  );
+  const absDiffDays = Math.abs(diffDays);
+  const commentLeftDays = diffDays > 0 ? 'đếm ngược' : 'đã qua';
+
+  return (
+    <CS.CommonContainer>
+      <CS.HorizontalBar />
+      <CS.CommonMargin margin="40px" />
+      <CS.CommonTitle>Calendar</CS.CommonTitle>
+      <CS.CommonBody>
+        <CS.CommonTextContainer>
+          <CS.CommonSubTitleLong>
+            <a>Quyền ❤ Mạnh</a>
+            {"'s Wedding Day"}
+            <br />
+            Ngày 19 tháng 10 năm 2025
+          </CS.CommonSubTitleLong>
+        </CS.CommonTextContainer>
+        <S.CalendarContainer>
+          <S.CalendarBody>
+            <DayPicker
+              mode="single"
+              defaultMonth={weddingDate}
+              modifiers={{ booked: weddingDate }}
+              modifiersStyles={{
+                booked: {
+                  border: '2px solid',
+                  color: color.wine,
+                  fontSize: '1.3rem',
+                },
+              }}
+              disableNavigation
+              showOutsideDays
+              locale={vi}
+              styles={{
+                caption: { color: color.wine },
+                tfoot: { textAlign: 'center' },
+              }}
+              formatters={{ formatCaption }}
+            />
+          </S.CalendarBody>
+        </S.CalendarContainer>
+      </CS.CommonBody>
+      <CS.CommonMargin margin="30px" />
+    </CS.CommonContainer>
+  );
+}
+
+export default CalendarCard;
