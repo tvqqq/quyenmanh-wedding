@@ -15,9 +15,18 @@ const pulse = keyframes`
 export const Container = styled.div<{ playing: boolean }>`
   position: fixed;
   bottom: 5vh;
-  left: max(min(3vw, 10px), calc(50vw - min(3vw, 10px) - 225px));
+  right: max(min(3vw, 10px), calc(50vw + min(3vw, 10px) - 225px));
   z-index: 10;
   border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  & > div {
+    margin: 0;
+  }
   ${({ playing }) =>
     playing &&
     css`

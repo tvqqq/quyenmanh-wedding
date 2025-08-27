@@ -37,8 +37,8 @@ function MusicPlayer() {
         <CircleIcon
           Icon={playing ? PauseIcon : MusicNoteIcon}
           circleSize="40px"
-          topOffset="7px"
-          leftOffset="7px"
+          topOffset="8px"
+          leftOffset="8px"
           fontSize="medium"
           color={color.brideColor}
         />
