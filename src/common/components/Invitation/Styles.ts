@@ -14,7 +14,7 @@ export const InvitationBody = styled.h4`
 export const InvitationImageTd = styled.td.attrs(
   (props: { backgroundImage: string }) => props,
 )`
-  // text-align: end;
+  // text-align: end; //
 
   background-image: url(${(props) => props.backgroundImage});
   background-repeat: no-repeat;
