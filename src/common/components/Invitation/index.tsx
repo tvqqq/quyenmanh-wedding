@@ -44,7 +44,10 @@ function Invitation() {
           </tbody>
         </CS.CommonTable>
       </CS.CommonBody>
-      <CS.MainImg src="/images/studios/DSC08677.jpg" alt="Love, love, love" />
+      <CS.MainImg
+        src="/images/studios/DSC08677.jpg"
+        alt="Love, love, love <3"
+      />
     </CS.CommonContainer>
   );
 }
