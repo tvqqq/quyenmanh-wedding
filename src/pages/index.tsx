@@ -13,6 +13,7 @@ import {
   MainCard,
   MapCard,
   VenueCard,
+  MusicPlayer,
 } from 'src/common/components';
 
 function strToBool(str: any): boolean {
@@ -36,6 +37,7 @@ function Home() {
       {/* <FlowerCard /> */}
       {/* <GuestBook /> */}
       <Footer />
+      <MusicPlayer />
       {/* <FloatingShare showAccount={showAccount} /> */}
     </div>
   );

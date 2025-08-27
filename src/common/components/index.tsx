@@ -10,3 +10,4 @@ export { default as Invitation } from './Invitation';
 export { default as MainCard } from './MainCard';
 export { default as MapCard } from './MapCard';
 export { default as VenueCard } from './VenueCard';
+export { default as MusicPlayer } from './MusicPlayer';
