@@ -76,9 +76,7 @@ function Invitation() {
               <td></td>
               <S.InvitationImageTd backgroundImage="/images/brush_trans_bride_light.png">
                 👰‍♀️ Cô dâu
-                <S.InvitationName style={{ fontSize: '90px' }}>
-                  Dương Thị Mạnh
-                </S.InvitationName>
+                <S.InvitationName>Dương Thị Mạnh</S.InvitationName>
               </S.InvitationImageTd>
             </tr>
           </tbody>

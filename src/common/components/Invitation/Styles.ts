@@ -24,7 +24,7 @@ export const InvitationImageTd = styled.td.attrs(
 
 export const InvitationName = styled.h4`
   font-family: 'HolidayMaria', cursive;
-  font-size: 85px;
+  font-size: clamp(70px, 8vw, 90px);
   margin: 0px 0 -5px 0;
   font-weight: normal;
   line-height: 0.9em;
