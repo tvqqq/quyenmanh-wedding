@@ -2,6 +2,14 @@ import * as CS from 'src/common/components/Styles';
 import * as S from './Styles';
 import { useEffect } from 'react';
 
+type Props = {
+  src: string;
+  width?: number;
+  height?: number;
+  loop?: boolean;
+  autoplay?: boolean;
+};
+
 function DotLottieInline({
   src,
   width = 300,
