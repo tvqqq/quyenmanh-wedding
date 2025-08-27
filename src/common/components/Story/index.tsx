@@ -27,6 +27,10 @@ function Story() {
           <S.Photo src="/images/studios/DSC08740.jpg" alt="Story 2" />
           <S.Photo src="/images/studios/DSC08786.jpg" alt="Story 3" />
           <S.Photo src="/images/studios/DSC08898.jpg" alt="Story 4" />
+          <S.Photo src="/images/studios/DSC08975.jpg" alt="Story 5" />
+          <S.Photo src="/images/studios/DSC09081.jpg" alt="Story 6" />
+          <S.Photo src="/images/studios/DSC09305.jpg" alt="Story 7" />
+          <S.Photo src="/images/studios/DSC09523.jpg" alt="Story 8" />
         </S.ImageSection>
       </S.Wrapper>
       <CS.CommonMargin margin="40px" />
