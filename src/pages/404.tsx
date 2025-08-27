@@ -6,17 +6,17 @@ function Custom404() {
   return (
     <CS.CommonContainer>
       <CS.CommonMargin margin="40px" />
-      <CS.CommonTitle>길을 잘못 들었나봐요!</CS.CommonTitle>
+      <CS.CommonTitle>Ơ kìa! Bạn đi đâu thế!</CS.CommonTitle>
       <CS.CommonBody>
         <Link href="/">
           <CS.MainImg
-            src="/images/mobile/SYD_0140.jpg"
+            src="/images/studios/DSC07981.jpg"
             alt="Page Not Found"
             style={{ cursor: 'pointer' }}
           />
         </Link>
         <CS.CommonSubTitleLong>
-          사진을 누르면 뒤로 돌아가져요 ~ ❤
+          Nhấp vào ảnh để quay lại ~ ❤
         </CS.CommonSubTitleLong>
       </CS.CommonBody>
     </CS.CommonContainer>

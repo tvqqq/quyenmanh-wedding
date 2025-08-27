@@ -12,6 +12,7 @@ import {
   Invitation,
   MainCard,
   MapCard,
+  VenueCard,
 } from 'src/common/components';
 
 function strToBool(str: any): boolean {
@@ -29,11 +30,12 @@ function Home() {
       <Contact />
       <Gallery />
       <CalendarCard />
+      <VenueCard />
       {/* <MapCard /> */}
       {/* {showAccount && <Account />} */}
       {/* <FlowerCard /> */}
       {/* <GuestBook /> */}
-      {/* <Footer /> */}
+      <Footer />
       {/* <FloatingShare showAccount={showAccount} /> */}
     </div>
   );

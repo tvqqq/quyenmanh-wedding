@@ -6,23 +6,7 @@ function Footer() {
     <CS.CommonContainer>
       <CS.CommonBody>
         <S.FooterBody>
-          Created by{' '}
-          <a
-            href="https://github.com/finani"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Inhwan
-          </a>{' '}
-          and{' '}
-          <a
-            href="https://github.com/kcyoon689"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Chaeyoon
-          </a>
-          .
+          Sự hiện diện của quý khách là niềm vinh hạnh cho gia đình chúng tôi.
         </S.FooterBody>
       </CS.CommonBody>
     </CS.CommonContainer>

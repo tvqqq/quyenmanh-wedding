@@ -57,14 +57,22 @@ function CalendarCard() {
       <CS.CommonMargin margin="40px" />
       <CS.CommonTitle>Calendar</CS.CommonTitle>
       <CS.CommonBody>
-        <CS.CommonTextContainer>
+        {/* <CS.CommonTextContainer>
           <CS.CommonSubTitleLong>
             <a>Quyền ❤ Mạnh</a>
             {"'s Wedding Day"}
             <br />
             Ngày 19 tháng 10 năm 2025
           </CS.CommonSubTitleLong>
-        </CS.CommonTextContainer>
+        </CS.CommonTextContainer> */}
+        <S.EventChip>
+          <S.Row>
+            <S.Col>Tháng 10</S.Col>
+            <S.Day>19</S.Day>
+            <S.Col>Năm 2025</S.Col>
+          </S.Row>
+          <S.Lunar>(Nhằm Ngày 28 Tháng 08 Năm Ất Tỵ)</S.Lunar>
+        </S.EventChip>
         <S.CalendarContainer>
           <S.CalendarBody>
             <DayPicker

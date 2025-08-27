@@ -14,4 +14,11 @@ export const GlobalStyle = createGlobalStyle`
       text-decoration: wavy underline;
     }
   }
+  @font-face {
+    font-family: 'HolidayMaria';
+    src: url('/fonts/MJ-HolidayMaria-Regular-1.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
 `;

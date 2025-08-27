@@ -1,6 +1,28 @@
 import * as CS from 'src/common/components/Styles';
 import * as S from './Styles';
+import { useEffect } from 'react';
 
+function DotLottieInline({
+  src,
+  width = 300,
+  height = 300,
+  loop = true,
+  autoplay = true,
+}: Props) {
+  useEffect(() => {
+    import('@dotlottie/player-component');
+  }, []);
+
+  return (
+    <dotlottie-player
+      src={src}
+      loop={loop}
+      autoplay={autoplay}
+      mode="normal"
+      style={{ width, height, display: 'block', margin: '0 auto' }}
+    />
+  );
+}
 function Invitation() {
   return (
     <CS.CommonContainer>
@@ -19,26 +41,36 @@ function Invitation() {
           <tbody>
             <tr>
               <td></td>
-              <S.InvitationImageTd
-                backgroundImage="/images/brush_trans_groom_light.png"
-                style={{ padding: '0px 10px 0px 0px' }}
-              >
+              <S.InvitationImageTd backgroundImage="/images/brush_trans_groom_light.png">
                 🤵 Chú rể
-                <span style={{ fontSize: '20px' }}>
-                  &nbsp;&nbsp;<b>Tất Vĩ Quyền</b>
-                </span>
+                <S.InvitationName>Tất Vĩ Quyền</S.InvitationName>
               </S.InvitationImageTd>
+            </tr>
+            {/* Lottie: dùng component client-only */}
+            <tr>
+              <td colSpan={2}>
+                <div
+                  style={{
+                    display: 'flex',
+                    justifyContent: 'center',
+                    marginTop: '-20px',
+                  }}
+                >
+                  <DotLottieInline
+                    src="/fonts/ring.lottie"
+                    width={200}
+                    height={200}
+                  />
+                </div>
+              </td>
             </tr>
             <tr>
               <td></td>
-              <S.InvitationImageTd
-                backgroundImage="/images/brush_trans_bride_light.png"
-                style={{ padding: '0px 0px 0px 20px' }}
-              >
+              <S.InvitationImageTd backgroundImage="/images/brush_trans_bride_light.png">
                 👰‍♀️ Cô dâu
-                <span style={{ fontSize: '20px' }}>
-                  &nbsp;&nbsp;<b>Dương Thị Mạnh</b>
-                </span>
+                <S.InvitationName style={{ fontSize: '90px' }}>
+                  Dương Thị Mạnh
+                </S.InvitationName>
               </S.InvitationImageTd>
             </tr>
           </tbody>
