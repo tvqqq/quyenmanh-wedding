@@ -1,8 +1,26 @@
-import styled from 'styled-components';
+import styled, { keyframes, css } from 'styled-components';
 
-export const Container = styled.div`
+const pulse = keyframes`
+  0% {
+    box-shadow: 0 0 0 0 rgba(219, 114, 144, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(219, 114, 144, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(219, 114, 144, 0);
+  }
+`;
+
+export const Container = styled.div<{ playing: boolean }>`
   position: fixed;
   bottom: 5vh;
   left: max(min(3vw, 10px), calc(50vw - min(3vw, 10px) - 225px));
   z-index: 10;
+  border-radius: 50%;
+  ${({ playing }) =>
+    playing &&
+    css`
+      animation: ${pulse} 1.5s ease-in-out infinite;
+    `};
 `;

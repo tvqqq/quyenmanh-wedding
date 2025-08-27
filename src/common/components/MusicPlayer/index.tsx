@@ -1,5 +1,6 @@
 import { useRef, useState, useEffect } from 'react';
 import MusicNoteIcon from '@mui/icons-material/MusicNote';
+import PauseIcon from '@mui/icons-material/Pause';
 
 import CircleIcon from '../CircleIcon';
 import { color } from 'src/common/utils/styles';
@@ -32,9 +33,9 @@ function MusicPlayer() {
   return (
     <>
       <audio ref={audioRef} src="/lifetime.mp3" loop />
-      <S.Container onClick={togglePlay}>
+      <S.Container onClick={togglePlay} playing={playing}>
         <CircleIcon
-          Icon={MusicNoteIcon}
+          Icon={playing ? PauseIcon : MusicNoteIcon}
           circleSize="40px"
           topOffset="7px"
           leftOffset="7px"
