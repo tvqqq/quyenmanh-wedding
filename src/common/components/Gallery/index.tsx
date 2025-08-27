@@ -5,22 +5,22 @@ import * as CS from 'src/common/components/Styles';
 
 function Gallery() {
   const images = [
-    {
-      original: '/images/studios/DSC08594.jpg',
-      thumbnail: '/images/studios/DSC08594.jpg',
-    },
-    {
-      original: '/images/studios/DSC08606.jpg',
-      thumbnail: '/images/studios/DSC08606.jpg',
-    },
+    // {
+    //   original: '/images/studios/DSC08594.jpg',
+    //   thumbnail: '/images/studios/DSC08594.jpg',
+    // },
+    // {
+    //   original: '/images/studios/DSC08606.jpg',
+    //   thumbnail: '/images/studios/DSC08606.jpg',
+    // },
     {
       original: '/images/studios/DSC08668.jpg',
       thumbnail: '/images/studios/DSC08668.jpg',
     },
-    {
-      original: '/images/studios/DSC08677.jpg',
-      thumbnail: '/images/studios/DSC08677.jpg',
-    },
+    // {
+    //   original: '/images/studios/DSC08677.jpg',
+    //   thumbnail: '/images/studios/DSC08677.jpg',
+    // },
     {
       original: '/images/studios/DSC08740.jpg',
       thumbnail: '/images/studios/DSC08740.jpg',
@@ -37,10 +37,10 @@ function Gallery() {
       original: '/images/studios/DSC08975.jpg',
       thumbnail: '/images/studios/DSC08975.jpg',
     },
-    {
-      original: '/images/studios/DSC09001.jpg',
-      thumbnail: '/images/studios/DSC09001.jpg',
-    },
+    // {
+    //   original: '/images/studios/DSC09001.jpg',
+    //   thumbnail: '/images/studios/DSC09001.jpg',
+    // },
     {
       original: '/images/studios/DSC09023.jpg',
       thumbnail: '/images/studios/DSC09023.jpg',
@@ -105,10 +105,10 @@ function Gallery() {
       original: '/images/studios/DSC07970.jpg',
       thumbnail: '/images/studios/DSC07970.jpg',
     },
-    {
-      original: '/images/studios/DSC07981.jpg',
-      thumbnail: '/images/studios/DSC07981.jpg',
-    },
+    // {
+    //   original: '/images/studios/DSC07981.jpg',
+    //   thumbnail: '/images/studios/DSC07981.jpg',
+    // },
     {
       original: '/images/studios/DSC07991.jpg',
       thumbnail: '/images/studios/DSC07991.jpg',

@@ -29,12 +29,12 @@ function Home() {
       <Contact />
       <Gallery />
       <CalendarCard />
-      <MapCard />
-      {showAccount && <Account />}
+      {/* <MapCard /> */}
+      {/* {showAccount && <Account />} */}
       {/* <FlowerCard /> */}
       {/* <GuestBook /> */}
-      <Footer />
-      <FloatingShare showAccount={showAccount} />
+      {/* <Footer /> */}
+      {/* <FloatingShare showAccount={showAccount} /> */}
     </div>
   );
 }
