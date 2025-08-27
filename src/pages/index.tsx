@@ -14,6 +14,7 @@ import {
   MapCard,
   VenueCard,
   MusicPlayer,
+  GiftBox,
 } from 'src/common/components';
 
 function strToBool(str: any): boolean {
@@ -32,6 +33,7 @@ function Home() {
       <Gallery />
       <CalendarCard />
       <VenueCard />
+      <GiftBox />
       {/* <MapCard /> */}
       {/* {showAccount && <Account />} */}
       {/* <FlowerCard /> */}
