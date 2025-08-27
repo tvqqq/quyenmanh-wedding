@@ -14,6 +14,7 @@ import {
   MapCard,
   VenueCard,
   MusicPlayer,
+  HappyWedding,
 } from 'src/common/components';
 
 function strToBool(str: any): boolean {
@@ -28,6 +29,7 @@ function Home() {
     <div style={{ fontFamily: "'Montserrat', sans-serif" }}>
       <MainCard />
       <Invitation />
+      <HappyWedding />
       <Contact />
       <Gallery />
       <CalendarCard />
