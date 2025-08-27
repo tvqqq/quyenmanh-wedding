@@ -12,6 +12,7 @@ import {
   Invitation,
   MainCard,
   MapCard,
+  Story,
   VenueCard,
   MusicPlayer,
 } from 'src/common/components';
@@ -28,6 +29,7 @@ function Home() {
     <div style={{ fontFamily: "'Montserrat', sans-serif" }}>
       <MainCard />
       <Invitation />
+      <Story />
       <Contact />
       <Gallery />
       <CalendarCard />
