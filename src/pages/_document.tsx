@@ -39,6 +39,7 @@ class MyDocument extends Document {
       <Html>
         <Head>
           <title>Quyen ❤ Manh | 19.10.25</title>
+          <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
           {/* Import Google Font */}
           <link
             href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
