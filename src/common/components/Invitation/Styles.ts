@@ -3,10 +3,12 @@ import styled from 'styled-components';
 export const InvitationBody = styled.h4`
   margin: 1rem;
 
-  font-size: 0.9rem;
+  font-size: 1.4rem;
   text-align: center;
 
-  line-height: 1.5rem;
+  line-height: 2.2rem;
+
+  font-family: 'Dancing Script', cursive;
 `;
 
 export const InvitationImageTd = styled.td.attrs(

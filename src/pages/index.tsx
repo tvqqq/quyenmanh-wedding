@@ -23,7 +23,7 @@ function Home() {
   const showAccount = strToBool(router.query['showAccount']);
 
   return (
-    <>
+    <div style={{ fontFamily: "'Montserrat', sans-serif" }}>
       <MainCard />
       <Invitation />
       <Contact />
@@ -35,7 +35,7 @@ function Home() {
       {/* <GuestBook /> */}
       <Footer />
       <FloatingShare showAccount={showAccount} />
-    </>
+    </div>
   );
 }
 

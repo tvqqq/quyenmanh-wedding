@@ -4,6 +4,7 @@ import { color } from 'src/common/utils/styles';
 export const GlobalStyle = createGlobalStyle`
   body{
     margin: 0;
+    font-family: "Montserrat", sans-serif;
   }
   a {
     color: ${color.wine};

@@ -38,8 +38,13 @@ class MyDocument extends Document {
     return (
       <Html>
         <Head>
-          <title>230408 인환 ❤ 채윤</title>
-          <Script
+          <title>Quyen ❤ Manh | 19.10.25</title>
+          {/* Import Google Font */}
+          <link
+            href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+            rel="stylesheet"
+          />
+          {/* <Script
             async
             strategy="beforeInteractive"
             onError={(e: any) => {
@@ -54,7 +59,7 @@ class MyDocument extends Document {
               console.error('Script (kakao) failed to load', e);
             }}
             src={`https://developers.kakao.com/sdk/js/kakao.js`}
-          />
+          /> */}
         </Head>
         <body>
           <Main />

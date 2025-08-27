@@ -7,34 +7,13 @@ function Invitation() {
       <CS.HorizontalBar />
       <CS.CommonMargin margin="40px" />
       {/* <CS.CommonTitle>이제 서로, 평생 함께</CS.CommonTitle> */}
-      <CS.CommonTitle>Có người nói</CS.CommonTitle>
+      <CS.CommonTitle></CS.CommonTitle>
       <CS.CommonBody>
-        <S.InvitationBody>
-          Tàu điện ngầm 5 phút 1 chuyến...
-          <br />
-          Xe bus 15 phút 1 chuyến...
-          <br />
-          Sinh nhật mỗi năm 1 lần...
-          <br />
-          Còn TÌNH YÊU thật sự...
-          <br />
-          ....có lẽ đời người chỉ có 1 lần...
-          <br />
-          <br></br>
-          Gặp nhau..
-          <br />
-          ....và yêu nhau
-          <br />
-          là do Duyên Số
-          <br />
-          nhưng...
-          <br />
-          có cầm tay nhau...
-          <br />
-          ....đi đến cuối con đường hay không
-          <br />
-          đó lại là Định Mệnh
-          <br />
+        <S.InvitationBody className="${dancingScript.className}">
+          Nắm tay đi trọn đường dài, <br />
+          Thương nhau giữ mãi tương lai vẹn tròn. <br />
+          Ngày vui rộn rã tiếng cười, <br />
+          Hai tim hòa nhịp muôn đời bên nhau. <br />
         </S.InvitationBody>
         <CS.CommonTable>
           <tbody>

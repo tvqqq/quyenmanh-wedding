@@ -6,7 +6,7 @@ function MainCard() {
     <CS.CommonContainer>
       <CS.MainImg src="/images/first.png" alt="Love, love, love" />
       <CS.CommonMargin margin="40px" />
-      <ReactAudioPlayer src="/lifetime.mp3" autoPlay controls />
+      {/* <ReactAudioPlayer src="/lifetime.mp3" autoPlay controls /> */}
     </CS.CommonContainer>
   );
 }
