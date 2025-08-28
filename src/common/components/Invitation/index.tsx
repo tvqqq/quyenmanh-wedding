@@ -1,6 +1,8 @@
 import * as CS from 'src/common/components/Styles';
 import * as S from './Styles';
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
+import { useMusic } from '../MusicPlayer/Context';
+import { lifetimeLyrics } from '../MusicPlayer/lifetimeLyrics';
 
 type Props = {
   src: string;
@@ -32,6 +34,39 @@ function DotLottieInline({
   );
 }
 function Invitation() {
+  const { playing, audioRef } = useMusic();
+  const [line, setLine] = useState(0);
+
+  useEffect(() => {
+    const audio = audioRef.current;
+    if (!audio) return;
+    const handleTime = () => {
+      const current = audio.currentTime;
+      const index = lifetimeLyrics.findIndex(
+        (l, i) =>
+          current >= l.time &&
+          (i === lifetimeLyrics.length - 1 ||
+            current < lifetimeLyrics[i + 1].time),
+      );
+      if (index !== -1) setLine(index);
+    };
+    audio.addEventListener('timeupdate', handleTime);
+    return () => audio.removeEventListener('timeupdate', handleTime);
+  }, [audioRef]);
+
+  useEffect(() => {
+    if (!playing) setLine(0);
+  }, [playing]);
+
+  const poem = (
+    <>
+      Nắm tay đi trọn đường dài, <br />
+      Thương nhau giữ mãi tương lai vẹn tròn. <br />
+      Ngày vui rộn rã tiếng cười, <br />
+      Hai tim hòa nhịp muôn đời bên nhau. <br />
+    </>
+  );
+
   return (
     <CS.CommonContainer>
       <CS.HorizontalBar />
@@ -40,10 +75,19 @@ function Invitation() {
       <CS.CommonTitle></CS.CommonTitle>
       <CS.CommonBody>
         <S.InvitationBody>
-          Nắm tay đi trọn đường dài, <br />
-          Thương nhau giữ mãi tương lai vẹn tròn. <br />
-          Ngày vui rộn rã tiếng cười, <br />
-          Hai tim hòa nhịp muôn đời bên nhau. <br />
+          {playing ? (
+            <S.LyricsWrapper>
+              <S.LyricsList line={line}>
+                {lifetimeLyrics.map((l, i) => (
+                  <S.LyricLine key={i} active={i === line}>
+                    {l.text}
+                  </S.LyricLine>
+                ))}
+              </S.LyricsList>
+            </S.LyricsWrapper>
+          ) : (
+            poem
+          )}
         </S.InvitationBody>
         <CS.CommonTable>
           <tbody>
