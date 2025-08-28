@@ -65,7 +65,7 @@ function Invitation() {
                   }}
                 >
                   <DotLottieInline
-                    src="/fonts/ring.lottie"
+                    src="/elements/ring.lottie"
                     width={200}
                     height={200}
                   />
