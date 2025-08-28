@@ -3,8 +3,6 @@ import { color } from 'src/common/utils/styles';
 
 export const CardWrapper = styled.div`
   position: relative;
-  border-left: 5px solid ${color.wine};
-  padding-left: 20px;
 `;
 
 export const BackgroundText = styled.div`
@@ -27,7 +25,7 @@ export const BackgroundText = styled.div`
 
 export const Frame = styled.div`
   position: relative;
-  width: fit-content;
+  width: 80%;
   margin: 40px auto 0;
   border: 6px solid ${color.wine};
   border-radius: 8px;
