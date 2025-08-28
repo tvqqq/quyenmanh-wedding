@@ -1,6 +1,5 @@
 import AutoStoriesIcon from '@mui/icons-material/AutoStories';
 import MovieFilterIcon from '@mui/icons-material/MovieFilter';
-import Button from '@mui/material/Button';
 import Tooltip from '@mui/material/Tooltip';
 
 import * as CS from 'src/common/components/Styles';
@@ -23,28 +22,26 @@ function Video() {
         <S.ButtonWrapper>
           <Tooltip title={TOOLTIP}>
             <span>
-              <Button
+              <S.PinkContainedButton
                 variant="contained"
-                color="primary"
                 startIcon={<AutoStoriesIcon />}
                 disabled
                 onClick={() => openVideo(OUR_STORY_URL)}
               >
                 Our Story
-              </Button>
+              </S.PinkContainedButton>
             </span>
           </Tooltip>
           <Tooltip title={TOOLTIP}>
             <span>
-              <Button
+              <S.PinkOutlinedButton
                 variant="outlined"
-                color="secondary"
                 startIcon={<MovieFilterIcon />}
                 disabled
                 onClick={() => openVideo(WEDDING_FILM_URL)}
               >
                 Wedding Film
-              </Button>
+              </S.PinkOutlinedButton>
             </span>
           </Tooltip>
         </S.ButtonWrapper>
