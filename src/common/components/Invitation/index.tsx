@@ -87,7 +87,6 @@ function Invitation() {
         Ngày vui rộn rã tiếng cười, <br />
         Hai tim hòa nhịp muôn đời bên nhau. <br />
       </S.InvitationBody>
-      <CS.CommonMargin margin="40px" />
     </CS.CommonContainer>
   );
 }

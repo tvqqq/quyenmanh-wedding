@@ -30,8 +30,8 @@ function Home() {
     <div style={{ fontFamily: "'Montserrat', sans-serif" }}>
       <MainCard />
       <Invitation />
-      <Gallery />
       <Video />
+      <Gallery />
       <CalendarCard />
       <VenueCard />
       <Contact />

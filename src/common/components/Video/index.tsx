@@ -16,32 +16,30 @@ function Video() {
 
   return (
     <CS.CommonContainer>
-      <CS.HorizontalBar />
-      <CS.CommonMargin margin="40px" />
       <CS.CommonBody>
         <S.ButtonWrapper>
           <Tooltip title={TOOLTIP}>
             <span>
-              <S.PinkContainedButton
-                variant="contained"
+              <S.PinkOutlinedButton
+                variant="outlined"
                 startIcon={<AutoStoriesIcon />}
                 disabled
                 onClick={() => openVideo(OUR_STORY_URL)}
               >
                 Our Story
-              </S.PinkContainedButton>
+              </S.PinkOutlinedButton>
             </span>
           </Tooltip>
           <Tooltip title={TOOLTIP}>
             <span>
-              <S.PinkOutlinedButton
-                variant="outlined"
+              <S.PinkContainedButton
+                variant="contained"
                 startIcon={<MovieFilterIcon />}
                 disabled
                 onClick={() => openVideo(WEDDING_FILM_URL)}
               >
                 Wedding Film
-              </S.PinkOutlinedButton>
+              </S.PinkContainedButton>
             </span>
           </Tooltip>
         </S.ButtonWrapper>
