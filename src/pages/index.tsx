@@ -8,6 +8,7 @@ import {
   FlowerCard,
   Footer,
   Gallery,
+  Video,
   GuestBook,
   Invitation,
   MainCard,
@@ -29,6 +30,7 @@ function Home() {
     <div style={{ fontFamily: "'Montserrat', sans-serif" }}>
       <MainCard />
       <Invitation />
+      <Video />
       <Gallery />
       <CalendarCard />
       <VenueCard />
