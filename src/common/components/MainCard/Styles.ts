@@ -8,15 +8,16 @@ export const CardWrapper = styled.div`
 export const BackgroundText = styled.div`
   position: absolute;
   top: 0;
-  left: 0;
-  width: 100%;
-  text-align: center;
+  left: -10%;
+  width: 120%;
+  text-align: left;
   font-family: 'Dancing Script', cursive;
-  font-size: 3rem;
+  font-size: 4rem;
   color: ${color.wine};
   line-height: 1.2;
-  opacity: 0.2;
+  opacity: 0.6;
   pointer-events: none;
+  z-index: 0;
 
   & span {
     display: block;
@@ -25,7 +26,8 @@ export const BackgroundText = styled.div`
 
 export const Frame = styled.div`
   position: relative;
-  width: 80%;
+  z-index: 1;
+  width: 70%;
   margin: 40px auto 0;
   border: 6px solid ${color.wine};
   border-radius: 8px;
