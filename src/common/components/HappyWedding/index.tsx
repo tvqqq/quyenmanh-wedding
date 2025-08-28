@@ -5,10 +5,13 @@ function HappyWedding() {
   return (
     <CS.CommonContainer>
       <S.Section>
-        <S.BackgroundText>Happy Wedding</S.BackgroundText>
+        <S.Background>
+          <S.BgText>Happy Wedding</S.BgText>
+          <S.BgText>Happy Wedding</S.BgText>
+          <S.BgText>Happy Wedding</S.BgText>
+        </S.Background>
         <S.Card>
           <S.Image src="/images/studios/DSC08668.jpg" alt="Happy Wedding" />
-          <CS.CommonMargin margin="20px" />
           <S.Text>
             Từ khi gặp nhau, chúng ta đã cùng nhau viết nên câu chuyện tình yêu
             tuyệt đẹp. Hôm nay là khởi đầu cho hành trình mới đầy ắp yêu thương.
