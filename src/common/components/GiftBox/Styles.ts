@@ -136,7 +136,7 @@ export const ModalBackdrop = styled.div`
 export const ModalContent = styled.div`
   background: linear-gradient(${color.brideColorLight}, ${color.brideColor});
   padding: 40px 20px 40px;
-  border-radius: 12px;
+  border-radius: 24px;
   width: 90%;
   max-width: 420px;
   position: relative;
@@ -158,24 +158,24 @@ export const CornerRibbon = styled.div`
   position: absolute;
   top: 0;
   right: 0;
-  width: 100px;
-  height: 100px;
+  width: 140px;
+  height: 140px;
   overflow: hidden;
   pointer-events: none;
 
   span {
     position: absolute;
-    top: 15px;
-    right: -40px;
-    width: 160px;
+    top: 30px;
+    right: -60px;
+    width: 220px;
     background: linear-gradient(${color.brideColorLight}, ${color.brideColor});
     transform: rotate(45deg);
     box-shadow: 0 3px 5px rgba(0, 0, 0, 0.3);
     color: ${color.white};
     text-align: center;
-    font-size: 0.9rem;
+    font-size: 1rem;
     font-weight: bold;
-    padding: 5px 0;
+    padding: 8px 0;
   }
 `;
 
@@ -214,8 +214,8 @@ export const ModalText = styled.p`
 
 export const QRGrid = styled.div`
   display: flex;
-  justify-content: space-around;
-  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
   margin-top: 20px;
 `;
 
@@ -223,7 +223,6 @@ export const QRCard = styled.div`
   display: flex;
   flex-direction: column;
   align-items: center;
-  margin: 10px;
   background: ${color.white};
   padding: 10px;
   border-radius: 8px;
