@@ -14,20 +14,28 @@ const pulse = keyframes`
 `;
 
 const openGift = keyframes`
-  from {
-    transform: scaleY(0);
+  0% {
+    transform: scale(0.7);
+    opacity: 0;
   }
-  to {
-    transform: scaleY(1);
+  60% {
+    transform: scale(1.05);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
   }
 `;
 
 const closeGift = keyframes`
   from {
-    transform: scaleY(1);
+    transform: scale(1);
+    opacity: 1;
   }
   to {
-    transform: scaleY(0);
+    transform: scale(0.7);
+    opacity: 0;
   }
 `;
 
@@ -89,12 +97,12 @@ export const ModalContent = styled.div`
   max-width: 420px;
   position: relative;
   text-align: center;
-  transform-origin: top;
+  transform-origin: center;
   box-shadow: 0 8px 15px rgba(0, 0, 0, 0.25);
   color: ${color.white};
 
   &.open {
-    animation: ${openGift} 0.3s forwards;
+    animation: ${openGift} 0.4s forwards;
   }
 
   &.closing {

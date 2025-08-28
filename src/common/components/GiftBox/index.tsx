@@ -17,9 +17,11 @@ function GiftBox() {
   }, []);
 
   const openModal = () => {
-    setOpen(true);
-    setClosing(false);
     setConfetti(true);
+    setTimeout(() => {
+      setOpen(true);
+      setClosing(false);
+    }, 1000);
     setTimeout(() => setConfetti(false), 3000);
   };
 
