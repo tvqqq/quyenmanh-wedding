@@ -92,34 +92,34 @@ export const ModalContent = styled.div`
   box-shadow: 0 8px 15px rgba(0, 0, 0, 0.25);
   color: ${color.white};
 
-  &::before,
-  &::after {
-    content: '';
-    position: absolute;
-    background: linear-gradient(#f9e16d, #f6b93b);
-  }
-
-  &::before {
-    top: 0;
-    bottom: 0;
-    left: 50%;
-    width: 12px;
-    transform: translateX(-50%);
-  }
-
-  &::after {
-    left: 0;
-    right: 0;
-    top: 50px;
-    height: 12px;
-  }
-
   &.open {
     animation: ${openGift} 0.3s forwards;
   }
 
   &.closing {
     animation: ${closeGift} 0.3s forwards;
+  }
+`;
+
+export const CornerRibbon = styled.div`
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100px;
+  height: 100px;
+  overflow: hidden;
+  pointer-events: none;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 10px;
+    right: -40px;
+    width: 160px;
+    height: 40px;
+    background: linear-gradient(#f9e16d, #f6b93b);
+    transform: rotate(45deg);
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.3);
   }
 `;
 

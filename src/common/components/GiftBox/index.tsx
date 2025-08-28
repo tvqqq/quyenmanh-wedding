@@ -64,6 +64,7 @@ function GiftBox() {
               onClick={(e) => e.stopPropagation()}
               className={closing ? 'closing' : 'open'}
             >
+              <S.CornerRibbon />
               <S.Close onClick={closeModal}>&times;</S.Close>
               <S.ModalTitle>Hộp mừng cưới</S.ModalTitle>
               <S.ModalText>
