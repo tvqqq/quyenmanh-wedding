@@ -81,35 +81,37 @@ export const ModalBackdrop = styled.div`
 `;
 
 export const ModalContent = styled.div`
-  background: ${color.brideColorLight};
-  padding: 20px;
-  border-radius: 8px;
+  background: linear-gradient(#ff5a5a, #ff0000);
+  padding: 30px 20px 40px;
+  border-radius: 12px;
   width: 90%;
   max-width: 420px;
   position: relative;
   text-align: center;
   transform-origin: top;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.25);
+  color: ${color.white};
 
   &::before,
   &::after {
     content: '';
     position: absolute;
-    background: ${color.brideColor};
+    background: linear-gradient(#f9e16d, #f6b93b);
   }
 
   &::before {
     top: 0;
     bottom: 0;
     left: 50%;
-    width: 10px;
+    width: 12px;
     transform: translateX(-50%);
   }
 
   &::after {
     left: 0;
     right: 0;
-    top: 40px;
-    height: 10px;
+    top: 50px;
+    height: 12px;
   }
 
   &.open {
@@ -127,14 +129,17 @@ export const Close = styled.span`
   right: 12px;
   font-size: 24px;
   cursor: pointer;
+  color: ${color.white};
 `;
 
 export const ModalTitle = styled.h3`
   margin-top: 0;
+  color: ${color.white};
 `;
 
 export const ModalText = styled.p`
   font-size: 0.9rem;
+  color: ${color.white};
 `;
 
 export const QRGrid = styled.div`
@@ -149,10 +154,14 @@ export const QRCard = styled.div`
   flex-direction: column;
   align-items: center;
   margin: 10px;
+  background: ${color.white};
+  padding: 10px;
+  border-radius: 8px;
 `;
 
 export const QRTitle = styled.h4`
   margin-bottom: 10px;
+  color: ${color.gray700};
 `;
 
 export const QRImage = styled.img`
@@ -171,8 +180,9 @@ export const QRButtons = styled.div`
 export const QRButton = styled.button`
   padding: 5px 10px;
   border: none;
-  background: ${color.gray200};
+  background: linear-gradient(#f9e16d, #f6b93b);
   cursor: pointer;
   border-radius: 4px;
   font-size: 0.8rem;
+  color: ${color.gray800};
 `;
