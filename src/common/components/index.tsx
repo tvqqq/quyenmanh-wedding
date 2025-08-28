@@ -12,3 +12,4 @@ export { default as MapCard } from './MapCard';
 export { default as VenueCard } from './VenueCard';
 export { default as MusicPlayer } from './MusicPlayer';
 export { default as GiftBox } from './GiftBox';
+export { default as Video } from './Video';

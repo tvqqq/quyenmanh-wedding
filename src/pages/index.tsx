@@ -8,6 +8,7 @@ import {
   FlowerCard,
   Footer,
   Gallery,
+  Video,
   GuestBook,
   Invitation,
   MainCard,
@@ -30,6 +31,7 @@ function Home() {
       <MainCard />
       <Invitation />
       <Gallery />
+      <Video />
       <CalendarCard />
       <VenueCard />
       <Contact />
