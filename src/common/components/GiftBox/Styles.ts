@@ -129,8 +129,9 @@ export const CornerRibbon = styled.div`
 
 export const Close = styled.span`
   position: absolute;
-  top: -100px;
-  right: -30px;
+  bottom: -50px;
+  left: 50%;
+  transform: translateX(-50%);
   font-size: 24px;
   cursor: pointer;
   color: ${color.gray600};
@@ -199,10 +200,17 @@ export const QRButtons = styled.div`
 
 export const QRButton = styled.button`
   padding: 5px 10px;
-  border: none;
-  background: linear-gradient(#f9e16d, #f6b93b);
+  border: 1px solid ${color.gray300};
+  background: ${color.white};
   cursor: pointer;
   border-radius: 4px;
   font-size: 0.8rem;
-  color: ${color.gray800};
+  color: ${color.gray700};
+  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+
+  &:hover {
+    background: ${color.gray100};
+    color: ${color.gray800};
+    transform: translateY(-2px);
+  }
 `;
