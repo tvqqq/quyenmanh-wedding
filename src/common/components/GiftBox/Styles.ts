@@ -46,67 +46,15 @@ export const SubTitle = styled.p`
 
 export const IconButton = styled.button`
   border: none;
-  background: ${color.brideColor};
+  background: transparent;
   cursor: pointer;
   animation: ${pulse} 2s infinite;
-  width: 80px;
-  height: 80px;
-  border-radius: 10px;
-  position: relative;
+  padding: 0;
 
-  &::before,
-  &::after {
-    content: '';
-    position: absolute;
-    background: ${color.white};
-  }
-
-  /* vertical ribbon */
-  &::before {
-    width: 16px;
-    height: 100%;
-    left: 50%;
-    top: 0;
-    transform: translateX(-50%);
-  }
-
-  /* horizontal ribbon */
-  &::after {
-    height: 16px;
-    width: 100%;
-    top: 50%;
-    left: 0;
-    transform: translateY(-50%);
-  }
-
-  span {
-    position: absolute;
-    top: -20px;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 40px;
-    height: 20px;
-    background: ${color.brideColorLight};
-    border-radius: 4px 4px 0 0;
-
-    &::before,
-    &::after {
-      content: '';
-      position: absolute;
-      width: 10px;
-      height: 10px;
-      background: ${color.brideColorLight};
-      border-radius: 50%;
-      top: -5px;
-    }
-
-    &::before {
-      left: -5px;
-    }
-
-    &::after {
-      right: -5px;
-    }
+  img {
+    width: 120px;
+    height: 120px;
+    display: block;
   }
 `;
 
@@ -135,7 +83,7 @@ export const ModalBackdrop = styled.div`
 
 export const ModalContent = styled.div`
   background: linear-gradient(${color.brideColorLight}, ${color.brideColor});
-  padding: 40px 20px 40px;
+  padding: 110px 20px 40px;
   border-radius: 24px;
   width: 90%;
   max-width: 420px;
@@ -181,7 +129,7 @@ export const CornerRibbon = styled.div`
 
 export const Close = styled.span`
   position: absolute;
-  top: -30px;
+  top: -100px;
   right: -30px;
   font-size: 24px;
   cursor: pointer;
@@ -201,10 +149,13 @@ export const ModalBox = styled.div`
 `;
 
 export const ModalGift = styled.img`
-  width: 120px;
-  height: 120px;
+  width: 180px;
+  height: 180px;
   object-fit: contain;
-  margin: 0 auto 10px;
+  position: absolute;
+  top: -90px;
+  left: 50%;
+  transform: translateX(-50%);
 `;
 
 export const ModalText = styled.p`

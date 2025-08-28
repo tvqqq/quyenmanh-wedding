@@ -4,7 +4,8 @@ import * as CS from 'src/common/components/Styles';
 import * as S from './Styles';
 import copyToClipboard from 'src/common/utils';
 
-const GIFT_PLACEHOLDER = 'https://via.placeholder.com/120?text=Gift+Box';
+const GIFT_PLACEHOLDER =
+  'https://via.placeholder.com/200x200/ffc0cb/ffffff?text=Gift+Box';
 
 function GiftBox() {
   const [open, setOpen] = useState(false);
@@ -45,9 +46,11 @@ function GiftBox() {
       <CS.CommonBody>
         <S.Section>
           <S.Title>Hộp mừng cưới</S.Title>
-          <S.SubTitle>Cảm ơn tất cả các tình cảm của mọi người đã dành cho Trinh và Khanh.</S.SubTitle>
+          <S.SubTitle>
+            Cảm ơn tất cả các tình cảm của mọi người đã dành cho Trinh và Khanh.
+          </S.SubTitle>
           <S.IconButton onClick={toggle} aria-label="Hộp mừng cưới">
-            <span />
+            <img src={GIFT_PLACEHOLDER} alt="Gift box" />
           </S.IconButton>
           {confetti && (
             <S.ConfettiWrapper>
