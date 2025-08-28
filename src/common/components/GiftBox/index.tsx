@@ -5,7 +5,7 @@ import * as S from './Styles';
 import copyToClipboard from 'src/common/utils';
 
 const GIFT_PLACEHOLDER =
-  'https://via.placeholder.com/200x200/ffc0cb/ffffff?text=Gift+Box';
+  'elements/giftbox.png'; /* Replace with actual gift box image path */
 
 function GiftBox() {
   const [open, setOpen] = useState(false);
@@ -47,7 +47,7 @@ function GiftBox() {
         <S.Section>
           <S.Title>Hộp mừng cưới</S.Title>
           <S.SubTitle>
-            Cảm ơn tất cả các tình cảm của mọi người đã dành cho Trinh và Khanh.
+            Cảm ơn tất cả các tình cảm của mọi người đã dành cho Quyền & Mạnh.
           </S.SubTitle>
           <S.IconButton onClick={toggle} aria-label="Hộp mừng cưới">
             <img src={GIFT_PLACEHOLDER} alt="Gift box" />
@@ -55,7 +55,7 @@ function GiftBox() {
           {confetti && (
             <S.ConfettiWrapper>
               <dotlottie-player
-                src="https://lottie.host/3be55d35-60f3-4555-b4a9-3c1ad2eac4de/v1K73uQ3QS.json"
+                src="elements/confetti.lottie"
                 autoplay
                 mode="normal"
               />
@@ -70,12 +70,12 @@ function GiftBox() {
                   <span>Hộp mừng cưới</span>
                 </S.CornerRibbon>
                 <S.ModalGift src={GIFT_PLACEHOLDER} alt="Gift box" />
-                <S.ModalText>
-                  Vợ chồng xin cảm ơn tất cả tình cảm của mọi người ạ ♥
-                </S.ModalText>
                 <S.QRGrid>
                   <S.QRCard>
-                    <S.QRTitle>Mừng cưới đến chú rể</S.QRTitle>
+                    <S.QRTitle>
+                      Mừng cưới đến
+                      <br /> chú rể
+                    </S.QRTitle>
                     <S.QRImage
                       src="https://via.placeholder.com/150?text=Groom+QR"
                       alt="QR Groom"
@@ -88,15 +88,16 @@ function GiftBox() {
                       >
                         Tải ảnh QR
                       </S.QRButton>
-                      <S.QRButton
-                        onClick={() => copyToClipboard('0000000000')}
-                      >
+                      <S.QRButton onClick={() => copyToClipboard('0000000000')}>
                         Copy STK
                       </S.QRButton>
                     </S.QRButtons>
                   </S.QRCard>
                   <S.QRCard>
-                    <S.QRTitle>Mừng cưới đến cô dâu</S.QRTitle>
+                    <S.QRTitle>
+                      Mừng cưới đến
+                      <br /> cô dâu
+                    </S.QRTitle>
                     <S.QRImage
                       src="https://via.placeholder.com/150?text=Bride+QR"
                       alt="QR Bride"
@@ -109,14 +110,15 @@ function GiftBox() {
                       >
                         Tải ảnh QR
                       </S.QRButton>
-                      <S.QRButton
-                        onClick={() => copyToClipboard('1111111111')}
-                      >
+                      <S.QRButton onClick={() => copyToClipboard('1111111111')}>
                         Copy STK
                       </S.QRButton>
                     </S.QRButtons>
                   </S.QRCard>
                 </S.QRGrid>
+                <S.ModalText>
+                  Vợ chồng xin cảm ơn tất cả tình cảm của mọi người ạ ♥
+                </S.ModalText>
               </S.ModalContent>
               <S.Close onClick={closeModal}>&times;</S.Close>
             </S.ModalBox>
@@ -129,4 +131,3 @@ function GiftBox() {
 }
 
 export default GiftBox;
-

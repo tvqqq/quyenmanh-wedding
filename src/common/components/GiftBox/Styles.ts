@@ -40,8 +40,8 @@ export const Title = styled.h2`
 `;
 
 export const SubTitle = styled.p`
-  font-size: 0.9rem;
-  margin-bottom: 20px;
+  font-size: 1rem;
+  // margin-bottom: 20px;
 `;
 
 export const IconButton = styled.button`
@@ -106,24 +106,24 @@ export const CornerRibbon = styled.div`
   position: absolute;
   top: 0;
   right: 0;
-  width: 140px;
+  width: 200px;
   height: 140px;
   overflow: hidden;
   pointer-events: none;
 
   span {
     position: absolute;
-    top: 30px;
-    right: -60px;
-    width: 220px;
+    top: 38px;
+    right: -71px;
+    width: 300px;
     background: linear-gradient(${color.brideColorLight}, ${color.brideColor});
-    transform: rotate(45deg);
+    transform: rotate(35deg);
     box-shadow: 0 3px 5px rgba(0, 0, 0, 0.3);
     color: ${color.white};
     text-align: center;
-    font-size: 1rem;
+    font-size: 1.2rem;
     font-weight: bold;
-    padding: 8px 0;
+    padding: 9px 0;
   }
 `;
 
@@ -150,12 +150,12 @@ export const ModalBox = styled.div`
 `;
 
 export const ModalGift = styled.img`
-  width: 180px;
-  height: 180px;
+  width: 240px;
+  height: 240px;
   object-fit: contain;
   position: absolute;
-  top: -90px;
-  left: 50%;
+  top: -112px;
+  left: 27%;
   transform: translateX(-50%);
 `;
 
@@ -204,7 +204,7 @@ export const QRButton = styled.button`
   background: ${color.white};
   cursor: pointer;
   border-radius: 4px;
-  font-size: 0.8rem;
+  font-size: 0.7rem;
   color: ${color.gray700};
   transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
 
