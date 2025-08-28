@@ -5,7 +5,48 @@ export const CardWrapper = styled.div`
   position: relative;
   border-left: 5px solid ${color.wine};
   padding-left: 20px;
+`;
+
+export const BackgroundText = styled.div`
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  font-family: 'Dancing Script', cursive;
+  font-size: 3rem;
+  color: ${color.wine};
+  line-height: 1.2;
+  opacity: 0.2;
+  pointer-events: none;
+
+  & span {
+    display: block;
+  }
+`;
+
+export const Frame = styled.div`
+  position: relative;
+  width: fit-content;
+  margin: 40px auto 0;
+  border: 6px solid ${color.wine};
+  border-radius: 8px;
   overflow: hidden;
+  background-color: ${color.white};
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: -6px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 30px;
+    background: ${color.white};
+    border: 6px solid ${color.wine};
+    border-bottom: none;
+    border-radius: 0 0 30px 30px;
+  }
 `;
 
 export const VideoWrapper = styled.div`
@@ -31,46 +72,4 @@ export const PlayIcon = styled.svg`
   width: 24px;
   height: 24px;
   fill: ${color.white};
-`;
-
-export const TopRings = styled.svg`
-  position: absolute;
-  top: 10px;
-  right: 20px;
-  width: 60px;
-  height: 40px;
-  stroke: ${color.wine};
-  stroke-width: 2;
-  fill: none;
-`;
-
-export const Curve = styled.svg`
-  position: absolute;
-  top: 0;
-  right: 0;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
-
-  & path {
-    stroke: ${color.wine};
-    stroke-width: 1;
-    fill: none;
-  }
-`;
-
-export const GuestHeading = styled.h2`
-  font-family: 'Dancing Script', cursive;
-  text-align: center;
-  color: ${color.gray900};
-  font-size: 2rem;
-  margin-top: 20px;
-  margin-bottom: 10px;
-`;
-
-export const GuestText = styled.p`
-  text-align: center;
-  margin: 0 20px 40px;
-  font-size: 1rem;
-  line-height: 1.4;
 `;
