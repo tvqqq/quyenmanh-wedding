@@ -29,10 +29,10 @@ function Home() {
     <div style={{ fontFamily: "'Montserrat', sans-serif" }}>
       <MainCard />
       <Invitation />
-      <Contact />
       <Gallery />
       <CalendarCard />
       <VenueCard />
+      <Contact />
       <GiftBox />
       {/* <MapCard /> */}
       {/* {showAccount && <Account />} */}

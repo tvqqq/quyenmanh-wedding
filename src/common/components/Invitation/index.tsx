@@ -34,17 +34,9 @@ function DotLottieInline({
 function Invitation() {
   return (
     <CS.CommonContainer>
-      <CS.HorizontalBar />
-      <CS.CommonMargin margin="40px" />
       {/* <CS.CommonTitle>이제 서로, 평생 함께</CS.CommonTitle> */}
-      <CS.CommonTitle></CS.CommonTitle>
+      <CS.CommonMargin margin="-40px" />
       <CS.CommonBody>
-        <S.InvitationBody>
-          Nắm tay đi trọn đường dài, <br />
-          Thương nhau giữ mãi tương lai vẹn tròn. <br />
-          Ngày vui rộn rã tiếng cười, <br />
-          Hai tim hòa nhịp muôn đời bên nhau. <br />
-        </S.InvitationBody>
         <CS.CommonTable>
           <tbody>
             <tr>
@@ -82,10 +74,20 @@ function Invitation() {
           </tbody>
         </CS.CommonTable>
       </CS.CommonBody>
+      <CS.CommonMargin margin="40px" />
+      <CS.HorizontalBar />
+      <CS.CommonMargin margin="40px" />
       <CS.MainImg
-        src="/images/studios/DSC08677.jpg"
+        src="/images/1.png"
         alt="Love, love, love <3"
       />
+      <S.InvitationBody>
+        Nắm tay đi trọn đường dài, <br />
+        Thương nhau giữ mãi tương lai vẹn tròn. <br />
+        Ngày vui rộn rã tiếng cười, <br />
+        Hai tim hòa nhịp muôn đời bên nhau. <br />
+      </S.InvitationBody>
+      <CS.CommonMargin margin="40px" />
     </CS.CommonContainer>
   );
 }
