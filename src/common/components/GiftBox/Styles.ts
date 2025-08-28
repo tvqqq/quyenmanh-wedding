@@ -46,17 +46,67 @@ export const SubTitle = styled.p`
 
 export const IconButton = styled.button`
   border: none;
-  background: none;
-  padding: 0;
+  background: ${color.brideColor};
   cursor: pointer;
   animation: ${pulse} 2s infinite;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+  width: 80px;
+  height: 80px;
+  border-radius: 10px;
+  position: relative;
 
-  img {
-    width: 80px;
-    height: 80px;
+  &::before,
+  &::after {
+    content: '';
+    position: absolute;
+    background: ${color.white};
+  }
+
+  /* vertical ribbon */
+  &::before {
+    width: 16px;
+    height: 100%;
+    left: 50%;
+    top: 0;
+    transform: translateX(-50%);
+  }
+
+  /* horizontal ribbon */
+  &::after {
+    height: 16px;
+    width: 100%;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+  }
+
+  span {
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 40px;
+    height: 20px;
+    background: ${color.brideColorLight};
+    border-radius: 4px 4px 0 0;
+
+    &::before,
+    &::after {
+      content: '';
+      position: absolute;
+      width: 10px;
+      height: 10px;
+      background: ${color.brideColorLight};
+      border-radius: 50%;
+      top: -5px;
+    }
+
+    &::before {
+      left: -5px;
+    }
+
+    &::after {
+      right: -5px;
+    }
   }
 `;
 
@@ -113,27 +163,30 @@ export const CornerRibbon = styled.div`
   overflow: hidden;
   pointer-events: none;
 
-  &::before {
-    content: '';
+  span {
     position: absolute;
-    top: 10px;
+    top: 15px;
     right: -40px;
     width: 160px;
-    height: 40px;
     background: linear-gradient(${color.brideColorLight}, ${color.brideColor});
     transform: rotate(45deg);
     box-shadow: 0 3px 5px rgba(0, 0, 0, 0.3);
+    color: ${color.white};
+    text-align: center;
+    font-size: 0.9rem;
+    font-weight: bold;
+    padding: 5px 0;
   }
 `;
 
 export const Close = styled.span`
   position: absolute;
-  top: -20px;
-  right: -20px;
+  top: -30px;
+  right: -30px;
   font-size: 24px;
   cursor: pointer;
-  color: ${color.gray800};
-  background: ${color.white};
+  color: ${color.gray600};
+  background: ${color.gray200};
   width: 32px;
   height: 32px;
   border-radius: 50%;
@@ -152,11 +205,6 @@ export const ModalGift = styled.img`
   height: 120px;
   object-fit: contain;
   margin: 0 auto 10px;
-`;
-
-export const ModalTitle = styled.h3`
-  margin-top: 0;
-  color: ${color.white};
 `;
 
 export const ModalText = styled.p`

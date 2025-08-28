@@ -47,7 +47,7 @@ function GiftBox() {
           <S.Title>Hộp mừng cưới</S.Title>
           <S.SubTitle>Cảm ơn tất cả các tình cảm của mọi người đã dành cho Trinh và Khanh.</S.SubTitle>
           <S.IconButton onClick={toggle} aria-label="Hộp mừng cưới">
-            <img src={GIFT_PLACEHOLDER} alt="Gift box" />
+            <span />
           </S.IconButton>
           {confetti && (
             <S.ConfettiWrapper>
@@ -63,9 +63,10 @@ function GiftBox() {
           <S.ModalBackdrop onClick={closeModal}>
             <S.ModalBox onClick={(e) => e.stopPropagation()}>
               <S.ModalContent className={closing ? 'closing' : 'open'}>
-                <S.CornerRibbon />
+                <S.CornerRibbon>
+                  <span>Hộp mừng cưới</span>
+                </S.CornerRibbon>
                 <S.ModalGift src={GIFT_PLACEHOLDER} alt="Gift box" />
-                <S.ModalTitle>Hộp mừng cưới</S.ModalTitle>
                 <S.ModalText>
                   Vợ chồng xin cảm ơn tất cả tình cảm của mọi người ạ ♥
                 </S.ModalText>
