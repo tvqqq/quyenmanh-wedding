@@ -7,7 +7,7 @@ export const CardWrapper = styled.div`
 
 export const BackgroundText = styled.div`
   position: absolute;
-  top: 0;
+  top: 40px;
   left: -10%;
   width: 120%;
   text-align: left;
@@ -17,7 +17,7 @@ export const BackgroundText = styled.div`
   line-height: 1.2;
   opacity: 0.6;
   pointer-events: none;
-  z-index: 0;
+  z-index: 2;
 
   & span {
     display: block;
@@ -27,7 +27,7 @@ export const BackgroundText = styled.div`
 export const Frame = styled.div`
   position: relative;
   z-index: 1;
-  width: 70%;
+  width: 60%;
   margin: 40px auto 0;
   border: 6px solid ${color.wine};
   border-radius: 8px;
