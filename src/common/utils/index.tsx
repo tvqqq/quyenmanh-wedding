@@ -20,7 +20,7 @@ const copyToClipboard = (copyString: string) => {
     document.getSelection()?.removeAllRanges();
     document.getSelection()?.addRange(selected);
   }
-  alert('복사되었습니다.\n( ' + copyString + ' )');
+  alert('Đã copy\n( ' + copyString + ' )');
 };
 
 export default copyToClipboard;

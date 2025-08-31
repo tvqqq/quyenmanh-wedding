@@ -1,5 +1,5 @@
 import PhoneIcon from '@mui/icons-material/Phone';
-import SmsIcon from '@mui/icons-material/Sms';
+import FacebookIcon from '@mui/icons-material/Facebook';
 
 import * as CS from 'src/common/components/Styles';
 import { color } from 'src/common/utils/styles';
@@ -25,8 +25,8 @@ function Contact() {
                   </a>
                 </td>
                 <td style={{ padding: '0px 0px 0px 10px' }}>
-                  <a href={'sms:010-4715-0476?&body=' + defaultMessage}>
-                    <CircleIcon Icon={SmsIcon} color={color.groomColor} />
+                  <a href="https://www.facebook.com/qeoqeoz">
+                    <CircleIcon Icon={FacebookIcon} color={color.groomColor} />
                   </a>
                 </td>
               </tr>
@@ -35,13 +35,13 @@ function Contact() {
                   <CS.CommonSubSubTitle>Liên hệ cô dâu</CS.CommonSubSubTitle>
                 </td>
                 <td style={{ padding: '0px 0px 0px 20px' }}>
-                  <a href="tel:000-0000-0000">
+                  <a href="tel:0962905342">
                     <CircleIcon Icon={PhoneIcon} color={color.brideColor} />
                   </a>
                 </td>
                 <td style={{ padding: '0px 0px 0px 10px' }}>
-                  <a href={'sms:000-0000-0000?&body=' + defaultMessage}>
-                    <CircleIcon Icon={SmsIcon} color={color.brideColor} />
+                  <a href="https://www.facebook.com/zin.zin.3726">
+                    <CircleIcon Icon={FacebookIcon} color={color.brideColor} />
                   </a>
                 </td>
               </tr>

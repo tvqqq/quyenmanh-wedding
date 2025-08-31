@@ -79,18 +79,18 @@ function GiftBox() {
                       <br /> chú rể
                     </S.QRTitle>
                     <S.QRImage
-                      src="https://via.placeholder.com/150?text=Groom+QR"
+                      src="/images/share/qr_quyen.png"
                       alt="QR Groom"
                     />
                     <S.QRButtons>
                       <S.QRButton
                         as="a"
-                        href="https://via.placeholder.com/150?text=Groom+QR"
+                        href="/images/share/qr_quyen.png"
                         download
                       >
                         Tải ảnh QR
                       </S.QRButton>
-                      <S.QRButton onClick={() => copyToClipboard('0000000000')}>
+                      <S.QRButton onClick={() => copyToClipboard('151618')}>
                         Copy STK
                       </S.QRButton>
                     </S.QRButtons>
@@ -101,18 +101,18 @@ function GiftBox() {
                       <br /> cô dâu
                     </S.QRTitle>
                     <S.QRImage
-                      src="https://via.placeholder.com/150?text=Bride+QR"
+                      src="/images/share/qr_manh.png"
                       alt="QR Bride"
                     />
                     <S.QRButtons>
                       <S.QRButton
                         as="a"
-                        href="https://via.placeholder.com/150?text=Bride+QR"
+                        href="/images/share/qr_manh.png"
                         download
                       >
                         Tải ảnh QR
                       </S.QRButton>
-                      <S.QRButton onClick={() => copyToClipboard('1111111111')}>
+                      <S.QRButton onClick={() => copyToClipboard('152628')}>
                         Copy STK
                       </S.QRButton>
                     </S.QRButtons>
