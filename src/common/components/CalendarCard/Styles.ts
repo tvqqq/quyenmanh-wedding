@@ -100,7 +100,18 @@ export const CalendarButtonList = styled.div`
   margin-top: 16px;
 `;
 
-export const AddToCalendarButton = styled.a`
+export const AddToCalendarButton = styled.button`
+  padding: 8px 16px;
+  background: ${color.wine};
+  color: ${color.white};
+  border-radius: 8px;
+  border: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+`;
+
+export const CalendarLink = styled.a`
   padding: 8px 16px;
   background: ${color.wine};
   color: ${color.white};
@@ -108,4 +119,27 @@ export const AddToCalendarButton = styled.a`
   text-decoration: none;
   font-size: 0.9rem;
   font-weight: 600;
+  text-align: center;
+`;
+
+export const ModalOverlay = styled.div`
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+`;
+
+export const ModalContent = styled.div`
+  background: ${color.white};
+  padding: 20px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
 `;

@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { format } from 'date-fns';
 import { vi } from 'date-fns/locale';
 import { DateFormatter, DayPicker } from 'react-day-picker';
@@ -10,6 +11,7 @@ import { color } from 'src/common/utils/styles';
 function CalendarCard() {
   const today = new Date();
   const weddingDate = new Date(Date.UTC(2025, 9, 19)); // 19th October 2025
+  const [showModal, setShowModal] = useState(false);
   console.log(`Wedding Date: ${weddingDate}`);
 
   const eventTitle = 'Lễ Thành Hôn của Quyền & Mạnh';
@@ -121,17 +123,24 @@ function CalendarCard() {
           </S.CalendarBody>
         </S.CalendarContainer>
         <S.CalendarButtonList>
-          <S.AddToCalendarButton
-            href={googleCalendarUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Google Calendar
-          </S.AddToCalendarButton>
-          <S.AddToCalendarButton href={icsHref}>
-            Apple Calendar
+          <S.AddToCalendarButton onClick={() => setShowModal(true)}>
+            Add to Calendar
           </S.AddToCalendarButton>
         </S.CalendarButtonList>
+        {showModal && (
+          <S.ModalOverlay onClick={() => setShowModal(false)}>
+            <S.ModalContent onClick={(e) => e.stopPropagation()}>
+              <S.CalendarLink
+                href={googleCalendarUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Google Calendar
+              </S.CalendarLink>
+              <S.CalendarLink href={icsHref}>Apple Calendar</S.CalendarLink>
+            </S.ModalContent>
+          </S.ModalOverlay>
+        )}
       </CS.CommonBody>
       <CS.CommonMargin margin="30px" />
     </CS.CommonContainer>
