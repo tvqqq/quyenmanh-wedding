@@ -12,6 +12,29 @@ function CalendarCard() {
   const weddingDate = new Date(Date.UTC(2025, 9, 19)); // 19th October 2025
   console.log(`Wedding Date: ${weddingDate}`);
 
+  const eventTitle = 'Lễ Thành Hôn của Quyền & Mạnh';
+  const eventLocation = 'The Adora Center, 431 Hoàng Văn Thụ Tân Bình';
+  const startTime = new Date(Date.UTC(2025, 9, 19, 11, 0));
+  const endTime = new Date(Date.UTC(2025, 9, 19, 14, 0));
+
+  const googleCalendarUrl = `https://www.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(
+    eventTitle,
+  )}&dates=${format(startTime, "yyyyMMdd'T'HHmmss'Z'")}/${format(
+    endTime,
+    "yyyyMMdd'T'HHmmss'Z'",
+  )}&location=${encodeURIComponent(eventLocation)}&ctz=Asia/Ho_Chi_Minh`;
+
+  const icsEvent = `BEGIN:VCALENDAR\nVERSION:2.0\nBEGIN:VEVENT\nDTSTART:${format(
+    startTime,
+    "yyyyMMdd'T'HHmmss'Z'",
+  )}\nDTEND:${format(
+    endTime,
+    "yyyyMMdd'T'HHmmss'Z'",
+  )}\nSUMMARY:${eventTitle}\nLOCATION:${eventLocation}\nEND:VEVENT\nEND:VCALENDAR`;
+  const icsHref = `data:text/calendar;charset=utf8,${encodeURIComponent(
+    icsEvent,
+  )}`;
+
   const seasonEmoji: Record<string, string> = {
     winter: '⛄️',
     spring: '🌸',
@@ -97,6 +120,18 @@ function CalendarCard() {
             />
           </S.CalendarBody>
         </S.CalendarContainer>
+        <S.CalendarButtonList>
+          <S.AddToCalendarButton
+            href={googleCalendarUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Google Calendar
+          </S.AddToCalendarButton>
+          <S.AddToCalendarButton href={icsHref}>
+            Apple Calendar
+          </S.AddToCalendarButton>
+        </S.CalendarButtonList>
       </CS.CommonBody>
       <CS.CommonMargin margin="30px" />
     </CS.CommonContainer>

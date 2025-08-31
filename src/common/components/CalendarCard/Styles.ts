@@ -1,4 +1,5 @@
 import styled from 'styled-components';
+import { color } from 'src/common/utils/styles';
 
 export const CalendarContainer = styled.div`
   display: flex;
@@ -89,4 +90,22 @@ export const Lunar = styled.div`
   color: #3d3d3d;
   opacity: 0.85;
   font-size: clamp(14px, 2.2vw, 18px);
+`;
+
+export const CalendarButtonList = styled.div`
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 16px;
+`;
+
+export const AddToCalendarButton = styled.a`
+  padding: 8px 16px;
+  background: ${color.wine};
+  color: ${color.white};
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
 `;
