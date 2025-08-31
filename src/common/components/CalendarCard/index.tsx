@@ -15,7 +15,7 @@ function CalendarCard() {
   console.log(`Wedding Date: ${weddingDate}`);
 
   const eventTitle = 'Lễ Thành Hôn của Quyền & Mạnh';
-  const eventLocation = 'ADORA, 431 Đ. Hoàng Văn Thụ, Phường Tân, Sơn Nhất, Hồ Chí Minh, Vietnam';
+  const eventLocation = 'ADORA Center, 431 Đ. Hoàng Văn Thụ, Phường Tân, Sơn Nhất, Hồ Chí Minh, Vietnam';
   const startTime = '20251019T180000';
   const endTime = '20251019T210000';
 
