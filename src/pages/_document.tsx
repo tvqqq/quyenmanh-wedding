@@ -46,7 +46,7 @@ class MyDocument extends Document {
             content="Join us in celebrating our special day."
           />
           <meta property="og:type" content="website" />
-          <meta property="og:image" content="/images/1.png" />
+          <meta property="og:image" content="/images/first.png" />
           {/* Import Google Font */}
           <link
             href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
