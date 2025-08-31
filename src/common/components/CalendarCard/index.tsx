@@ -16,23 +16,26 @@ function CalendarCard() {
 
   const eventTitle = 'Lễ Thành Hôn của Quyền & Mạnh';
   const eventLocation = 'The Adora Center, 431 Hoàng Văn Thụ Tân Bình';
-  const startTime = new Date(Date.UTC(2025, 9, 19, 11, 0));
-  const endTime = new Date(Date.UTC(2025, 9, 19, 14, 0));
+  const startTime = '20251019T180000';
+  const endTime = '20251019T210000';
 
   const googleCalendarUrl = `https://www.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(
     eventTitle,
-  )}&dates=${format(startTime, "yyyyMMdd'T'HHmmss'Z'")}/${format(
-    endTime,
-    "yyyyMMdd'T'HHmmss'Z'",
-  )}&location=${encodeURIComponent(eventLocation)}&ctz=Asia/Ho_Chi_Minh`;
+  )}&dates=${startTime}/${endTime}&location=${encodeURIComponent(
+    eventLocation,
+  )}&ctz=Asia/Ho_Chi_Minh`;
 
-  const icsEvent = `BEGIN:VCALENDAR\nVERSION:2.0\nBEGIN:VEVENT\nDTSTART:${format(
-    startTime,
-    "yyyyMMdd'T'HHmmss'Z'",
-  )}\nDTEND:${format(
-    endTime,
-    "yyyyMMdd'T'HHmmss'Z'",
-  )}\nSUMMARY:${eventTitle}\nLOCATION:${eventLocation}\nEND:VEVENT\nEND:VCALENDAR`;
+  const icsEvent = [
+    'BEGIN:VCALENDAR',
+    'VERSION:2.0',
+    'BEGIN:VEVENT',
+    `DTSTART;TZID=Asia/Ho_Chi_Minh:${startTime}`,
+    `DTEND;TZID=Asia/Ho_Chi_Minh:${endTime}`,
+    `SUMMARY:${eventTitle}`,
+    `LOCATION:${eventLocation}`,
+    'END:VEVENT',
+    'END:VCALENDAR',
+  ].join('\n');
   const icsHref = `data:text/calendar;charset=utf8,${encodeURIComponent(
     icsEvent,
   )}`;
