@@ -40,6 +40,13 @@ class MyDocument extends Document {
         <Head>
           <title>Quyen ❤ Manh | 19.10.25</title>
           <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+          <meta property="og:title" content="Quyen ❤ Manh | 19.10.25" />
+          <meta
+            property="og:description"
+            content="Join us in celebrating our special day."
+          />
+          <meta property="og:type" content="website" />
+          <meta property="og:image" content="/images/1.png" />
           {/* Import Google Font */}
           <link
             href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
