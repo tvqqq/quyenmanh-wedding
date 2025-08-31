@@ -167,7 +167,7 @@ export const ModalGift = styled.img`
   object-fit: contain;
   position: absolute;
   top: -112px;
-  left: 50%;
+  left: 27%;
   transform: translateX(-50%);
 
   @media (max-width: 390px) {
