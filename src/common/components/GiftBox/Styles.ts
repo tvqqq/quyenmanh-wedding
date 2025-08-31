@@ -108,6 +108,10 @@ export const ModalContent = styled.div`
   &.closing {
     animation: ${closeGift} 0.3s forwards;
   }
+
+  @media (max-width: 390px) {
+    padding: 90px 16px 32px;
+  }
 `;
 
 export const CornerRibbon = styled.div`
@@ -163,8 +167,14 @@ export const ModalGift = styled.img`
   object-fit: contain;
   position: absolute;
   top: -112px;
-  left: 27%;
+  left: 50%;
   transform: translateX(-50%);
+
+  @media (max-width: 390px) {
+    width: 200px;
+    height: 200px;
+    top: -90px;
+  }
 `;
 
 export const ModalText = styled.p`
@@ -177,6 +187,10 @@ export const QRGrid = styled.div`
   justify-content: center;
   gap: 20px;
   margin-top: 20px;
+
+  @media (max-width: 390px) {
+    gap: 10px;
+  }
 `;
 
 export const QRCard = styled.div`
@@ -198,6 +212,11 @@ export const QRImage = styled.img`
   height: 150px;
   object-fit: cover;
   border: 1px solid ${color.gray200};
+
+  @media (max-width: 390px) {
+    width: 120px;
+    height: 120px;
+  }
 `;
 
 export const QRButtons = styled.div`
