@@ -74,8 +74,15 @@ export const HorizontalBar = styled.hr`
   background-color: ${color.gray900};
 `;
 
-export const MainImg = styled.img`
+export const MainImg = styled.img.attrs({
+  loading: 'lazy',
+  onError: (e: any) => {
+    e.currentTarget.src = '/images/placeholder.svg';
+  },
+})`
   width: 100%;
+  height: auto;
+  object-fit: cover;
 `;
 
 export const ImageContainer = styled.div.attrs(

@@ -161,7 +161,12 @@ export const ModalBox = styled.div`
   position: relative;
 `;
 
-export const ModalGift = styled.img`
+export const ModalGift = styled.img.attrs({
+  loading: 'lazy',
+  onError: (e: any) => {
+    e.currentTarget.src = '/images/placeholder.svg';
+  },
+})`
   width: 240px;
   height: 240px;
   object-fit: contain;
@@ -207,7 +212,12 @@ export const QRTitle = styled.h4`
   color: ${color.gray700};
 `;
 
-export const QRImage = styled.img`
+export const QRImage = styled.img.attrs({
+  loading: 'lazy',
+  onError: (e: any) => {
+    e.currentTarget.src = '/images/placeholder.svg';
+  },
+})`
   width: 150px;
   height: 150px;
   object-fit: cover;

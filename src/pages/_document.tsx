@@ -47,11 +47,32 @@ class MyDocument extends Document {
           />
           <meta property="og:type" content="website" />
           <meta property="og:image" content="/images/first.png" />
-          {/* Import Google Font */}
+          {/* Optimize Google Fonts loading */}
+          <link rel="preconnect" href="https://fonts.googleapis.com" />
+          <link
+            rel="preconnect"
+            href="https://fonts.gstatic.com"
+            crossOrigin=""
+          />
+          <link
+            rel="preload"
+            as="style"
+            href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+          />
           <link
             href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
             rel="stylesheet"
+            media="print"
+            onLoad={(e) => {
+              (e.target as HTMLLinkElement).media = 'all';
+            }}
           />
+          <noscript>
+            <link
+              href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+              rel="stylesheet"
+            />
+          </noscript>
           {/* <Script
             async
             strategy="beforeInteractive"
