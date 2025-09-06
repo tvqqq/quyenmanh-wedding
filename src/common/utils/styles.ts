@@ -16,7 +16,7 @@ export const color = {
   wine: '#db7290',
 
   groomColor: '#6fa8dc',
-  groomColorLight: '##bdd7ef',
+  groomColorLight: '#bdd7ef',
   brideColor: '#db7290',
   brideColorLight: '#efbdd7',
   kakaoColor: '#ffeb00',
